@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazizi Amahle | House Renovations At Your Service</title>
+<meta name="description" content="South African handyman and home renovation service: carpentry, electrical, maintenance, painting and plumbing.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--navy-2:#16325C;--orange:#E8650A;--orange-2:#FF7A1F;--tint:#F3F6FB;--strip:#E7EDF7;--ink:#33475F;--wa:#25D366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--navy);background:#fff}
+a{color:var(--orange)}a:hover{color:#B84D04}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #E5EAF2}
+.hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:12px;padding-bottom:12px}
+.logo{font-weight:800;font-size:22px;color:var(--navy);text-decoration:none;letter-spacing:-.02em}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600;font-size:15px}
+nav a{color:var(--navy);text-decoration:none}nav a:hover{color:var(--orange)}
+.hbtns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;transition:background .2s}
+.b-or{background:var(--orange);color:var(--navy)}.b-or:hover{background:var(--orange-2);color:var(--navy)}
+.b-nv{background:var(--navy);color:#fff}.b-nv:hover{background:var(--navy-2);color:#fff}
+.b-wa{background:var(--wa);color:#06210F}.b-wa:hover{background:#3DE07B;color:#06210F}
+.b-ol{border:2px solid #fff;color:#fff;padding:12px 26px}.b-ol:hover{background:#fff;color:var(--navy)}
+.b-wh{background:#fff;color:var(--navy)}.b-wh:hover{background:#F3F6FB;color:var(--navy)}
+.sm{padding:10px 20px;font-size:15px}
+.hero{background:var(--navy) url('images/project-02.jpeg') center/cover;color:#fff;padding:0}
+.hero-in{background:linear-gradient(90deg,rgba(11,31,58,.95),rgba(11,31,58,.8));padding:clamp(64px,10vw,130px) 0}
+.eyebrow{color:var(--orange);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:14px;margin-bottom:12px}
+.hero .eyebrow{color:#FF9A4D;margin-bottom:18px}
+h1{font-size:clamp(40px,7vw,80px);line-height:1.02;font-weight:800;letter-spacing:-.03em;margin:0;max-width:820px;text-wrap:balance}
+.lead{font-size:clamp(17px,2vw,21px);line-height:1.6;max-width:600px;margin:24px 0 36px;color:#E6ECF5}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+section{padding:clamp(56px,8vw,100px) 0}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:0 0 20px}
+.about p{font-size:18px;line-height:1.7;margin:0;color:var(--ink);max-width:720px}
+.grid{display:grid;gap:20px}
+.trusts{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:44px}
+.trust{background:var(--tint);border-radius:20px;padding:28px}
+.ti{width:52px;height:52px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.trust h3,.card h3{margin:0 0 8px;font-size:20px;font-weight:800}
+.trust p,.card p{margin:0;color:var(--ink);line-height:1.6;font-size:15px}
+.cards{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:36px}
+.card{border:1px solid #E1E8F2;border-radius:20px;padding:28px;transition:box-shadow .2s}
+.card:hover{box-shadow:0 12px 30px rgba(11,31,58,.12)}
+.card svg{margin-bottom:18px}.card h3{font-size:22px}
+.strip{margin-top:24px;background:var(--strip);border-radius:20px;padding:28px 32px;line-height:1.7;font-size:17px}
+.strip b{display:block;margin-bottom:6px;font-weight:800}
+#gallery{background:var(--tint)}
+.gal{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:36px}
+.gal button{padding:0;border:0;aspect-ratio:4/3;border-radius:18px;overflow:hidden;cursor:zoom-in;background:#D6DFEC}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gal button:hover img{transform:scale(1.07)}
+#lb{position:fixed;inset:0;z-index:100;background:rgba(7,18,36,.92);display:none;align-items:center;justify-content:center;padding:24px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:12px;object-fit:contain}
+#lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;font-size:26px;font-weight:800;cursor:pointer;background:#fff;color:var(--navy)}
+#lb .x{top:16px;right:16px;background:var(--orange)}#lb .p{left:16px;top:50%}#lb .n{right:16px;top:50%}
+#contact{background:var(--orange);text-align:center}
+#contact h2{font-size:clamp(32px,5vw,56px);color:#fff;text-shadow:0 1px 0 rgba(11,31,58,.25)}
+#contact p{font-size:19px;font-weight:600;margin:0 0 28px}
+.big{display:block;font-size:clamp(32px,6vw,60px);font-weight:800;color:var(--navy);text-decoration:none;letter-spacing:-.02em;margin-bottom:28px}
+.big:hover{color:#fff}
+#contact .row{justify-content:center}
+footer{background:var(--navy);color:#D5DEEC;padding:56px 0 28px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+.fg b{display:block;color:#fff;margin-bottom:10px;font-weight:800}
+.fg .name{font-size:22px;margin:0}
+.fg div{line-height:1.9}
+footer a{color:#FF9A4D;text-decoration:none;font-weight:700}footer a:hover{color:#fff}
+.copy{margin-top:36px;padding-top:20px;border-top:1px solid #2A4268;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+<a class="logo" href="#home">Amazizi Amahle</a>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+<div class="hbtns"><a class="btn b-or sm" href="tel:+27630711864">Call Now · +27 63 071 1864</a><a class="btn b-nv sm" href="#contact">Get a Quote</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-in"><div class="wrap">
+<div class="eyebrow">Handyman &amp; home renovations · South Africa</div>
+<h1>House Renovations At Your Service</h1>
+<p class="lead">Quality workmanship for homes and businesses — from built-in cupboards to full renovations, done right the first time.</p>
+<div class="row">
+<a class="btn b-or" href="#contact">Request a Quote</a>
+<a class="btn b-wa" href="https://wa.me/27630711864" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A10 10 0 1 1 12 22zm5.5-7.5c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4.1-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1c.2.2 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.6-.1 1.800-.7 2-1.400.3-.7.3-1.300.2-1.400l-.3-.2z"/></svg>WhatsApp Us</a>
+<a class="btn b-ol" href="#gallery">View Our Work</a>
+</div></div></div></section>
+<section class="about"><div class="wrap">
+<div class="eyebrow">About us</div>
+<h2>Your local handyman, built on trust</h2>
+<p>Amazizi Amahle is a South African handyman and home renovation service. We design, build and repair — kitchen cupboards, wardrobes, ceilings, tiling and more — with honest advice and tidy, dependable work from first visit to final finish.</p>
+<div class="grid trusts"><div class="trust"><div class="ti"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5l-6.300 3.600 1.500-7L2 9.300l7-.8z"/></svg></div><h3>Quality Workmanship</h3><p>Careful, precise finishes on every job.</p></div><div class="trust"><div class="ti"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"/></svg></div><h3>Reliable Service</h3><p>We show up on time and finish what we start.</p></div><div class="trust"><div class="ti"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12l-8 8-9-9V3h8z"/></svg></div><h3>Fair Pricing</h3><p>Clear quotes with no surprises.</p></div></div>
+</div></section>
+<section id="services" style="padding-top:0"><div class="wrap">
+<div class="eyebrow">Services</div>
+<h2>What we do</h2>
+<div class="grid cards"><div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l6 6-9 9H5v-6zM12 6l6 6"/></svg><h3>Carpentry</h3><p>Built-in cupboards, wardrobes, vanities, desks and decks.</p></div><div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><h3>Electrical</h3><p>Safe wiring, lighting and repairs for homes and businesses.</p></div><div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.5 2.5-2.2-.5-.5-2.2z"/></svg><h3>Maintenance</h3><p>General repairs and upkeep to keep your property in shape.</p></div><div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13v6H4zM17 7h3v6h-9v3M10 16h2v5h-2z"/></svg><h3>Painting</h3><p>Clean interior and exterior finishes that last.</p></div><div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg><h3>Plumbing</h3><p>Pipe installs, leaks, drainage and fittings done properly.</p></div></div>
+<div class="strip"><b>Also available</b>Built-in kitchen cupboards · Wardrobes · Vanities · Decks · Ceilings · Tiling · Burglar doors · Barnglas · House renovations · and more</div>
+</div></section>
+<section id="gallery"><div class="wrap">
+<div class="eyebrow">Gallery</div>
+<h2>Recent projects</h2>
+<div class="grid gal" id="gal"></div>
+</div></section>
+<section id="contact"><div class="wrap" style="max-width:800px">
+<h2>Ready to start your project?</h2>
+<p>Call, email or message us for a free quote.</p>
+<a class="big" href="tel:+27630711864">+27 63 071 1864</a>
+<div class="row">
+<a class="btn b-nv" href="tel:+27630711864">Call Now</a>
+<a class="btn b-wh" href="mailto:info@amaziziamahle.co.za">Email Us</a>
+<a class="btn b-wa" href="https://wa.me/27630711864" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A10 10 0 1 1 12 22zm5.5-7.5c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4.1-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1c.2.2 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.6-.1 1.800-.7 2-1.400.3-.7.3-1.300.2-1.400l-.3-.2z"/></svg>WhatsApp</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="fg">
+<div><b class="name">Amazizi Amahle</b>House Renovations At Your Service</div>
+<div><b>Services</b>Carpentry<br>Electrical<br>Maintenance<br>Painting<br>Plumbing</div>
+<div><b>Contact</b><a href="tel:+27630711864">+27 63 071 1864</a><br><a href="https://wa.me/27630711864" target="_blank" rel="noopener">WhatsApp us</a><br><a href="mailto:info@amaziziamahle.co.za">info@amaziziamahle.co.za</a></div>
+</div>
+<div class="copy">© 2026 Amazizi Amahle. All rights reserved.</div>
+</div></footer>
+<div id="lb" role="dialog" aria-modal="true"><img alt=""><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><button class="n" aria-label="Next">›</button></div>
+<script>
+const N=15,src=i=>'images/project-'+String(i+1).padStart(2,'0')+'.jpeg';
+const gal=document.getElementById('gal'),lb=document.getElementById('lb'),im=lb.querySelector('img');let cur=0;
+for(let i=0;i<N;i++){const b=document.createElement('button');b.setAttribute('aria-label','Open project photo '+(i+1));b.innerHTML='<img loading="lazy" alt="Project photo '+(i+1)+'" src="'+src(i)+'">';b.onclick=()=>show(i);gal.appendChild(b)}
+function show(i){cur=(i+N)%N;im.src=src(cur);lb.classList.add('on')}
+lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('x'))lb.classList.remove('on')};
+lb.querySelector('.p').onclick=()=>show(cur-1);lb.querySelector('.n').onclick=()=>show(cur+1);
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+</script>
+</body>
+</html>
