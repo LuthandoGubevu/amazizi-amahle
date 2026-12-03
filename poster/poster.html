@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Amazizi Amahle | Poster (A4)</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--navy:#0B1F3A;--orange:#E8650A;--tint:#F3F6FB;--ink:#33475F}
+*{box-sizing:border-box;margin:0}
+html,body{background:#8a94a3}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--navy);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;margin:0 auto;background:#fff;display:flex;flex-direction:column;overflow:hidden}
+.top{background:var(--navy);color:#fff;padding:13mm 14mm 30mm}
+.brand{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:8mm;letter-spacing:-.02em}
+.logo i{display:inline-block;width:3mm;height:3mm;border-radius:50%;background:var(--orange);margin-left:1mm}
+.tag{font-weight:800;font-size:3mm;letter-spacing:.16em;text-transform:uppercase;color:#FF9A4D}
+h1{font-size:19.5mm;white-space:nowrap;line-height:.98;font-weight:800;letter-spacing:-.035em;margin-top:11mm}
+h1 span{color:var(--orange)}
+.lead{font-size:5mm;line-height:1.45;font-weight:500;color:#E6ECF5;margin-top:6mm;max-width:150mm}
+.photos{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:4mm;height:76mm;margin:-23mm 14mm 0}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:5mm;border:1.2mm solid #fff;box-shadow:0 3mm 8mm rgba(11,31,58,.25);background:#D6DFEC;min-height:0}
+.services{flex:1;padding:8mm 14mm 0;display:flex;flex-direction:column;justify-content:center;gap:5mm}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:3mm}
+.card{background:var(--tint);border-radius:4mm;padding:4.5mm 2mm;text-align:center;font-weight:800;font-size:4.3mm}
+.card svg{display:block;width:9mm;height:9mm;margin:0 auto 2mm}
+.also{font-size:3.9mm;line-height:1.6;font-weight:600;color:var(--ink);text-align:center}
+.also b{color:var(--navy);font-weight:800}
+.trust{display:flex;justify-content:center;gap:9mm;font-weight:800;font-size:3.9mm}
+.trust span::before{content:"✓";color:var(--orange);margin-right:1.5mm}
+.cta{background:var(--orange);margin-top:7mm;padding:10mm 14mm;display:flex;align-items:center;justify-content:space-between;gap:8mm}
+.cta small{display:block;font-weight:800;font-size:5.4mm;color:#fff}
+.phone{font-size:19mm;font-weight:800;letter-spacing:-.03em;line-height:1.05;white-space:nowrap;margin:1mm 0 2mm}
+.cta p{font-weight:700;font-size:4.2mm}
+.qr{background:#fff;border-radius:4mm;padding:3mm 3mm 2mm;text-align:center;font-weight:800;font-size:2.9mm;flex:none}
+.qr img{display:block;width:30mm;height:30mm;margin-bottom:1.5mm}
+@media print{html,body{background:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="top">
+    <div class="brand"><div class="logo">Amazizi Amahle<i></i></div><div class="tag">Handyman &amp; Home Renovations</div></div>
+    <h1>House Renovations<br><span>At Your Service</span></h1>
+    <p class="lead">Quality workmanship for homes and businesses, from built-in cupboards to full renovations, done right the first time.</p>
+  </div>
+  <div class="photos">
+    <img src="../images/project-05.jpeg" alt="Built-in wardrobes">
+    <img src="../images/project-02.jpeg" alt="TV wall unit">
+    <img src="../images/project-03.jpeg" alt="Built-in shelving">
+  </div>
+  <div class="services">
+    <div class="cards">
+      <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l6 6-9 9H5v-6zM12 6l6 6"/></svg>Carpentry</div>
+      <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Electrical</div>
+      <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.5 2.5-2.2-.5-.5-2.2z"/></svg>Maintenance</div>
+      <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13v6H4zM17 7h3v6h-9v3M10 16h2v5h-2z"/></svg>Painting</div>
+      <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="#E8650A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg>Plumbing</div>
+    </div>
+    <p class="also"><b>Also available:</b> Kitchen cupboards · Wardrobes · Vanities · Decks · Ceilings · Tiling · Burglar doors · Full house renovations</p>
+    <div class="trust"><span>Quality workmanship</span><span>Reliable service</span><span>Fair pricing</span></div>
+  </div>
+  <div class="cta">
+    <div>
+      <small>Call or WhatsApp for a free quote</small>
+      <div class="phone">+27 63 071 1864</div>
+      <p>Homes and businesses · South Africa</p>
+    </div>
+    <div class="qr"><img src="whatsapp-qr.svg" alt="WhatsApp QR code">Scan to WhatsApp</div>
+  </div>
+</div>
+</body>
+</html>
